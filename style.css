@@ -1,0 +1,23 @@
+code {
+    background-color: rgb(255, 186, 240);
+}
+table{
+    color:black;
+    margin:1 rem;
+    align-items:center;
+    border:1px solid black;
+    border-collapse:collapse;
+}
+th,td {
+    border: 1px solid black;
+    padding:0.5rem;
+}
+th {
+    background-color:rgb(199, 141, 189)
+}
+td {
+    text-align:center;
+}
+body {
+    background-color:rgb(183, 217, 231)
+}
